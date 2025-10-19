@@ -62,7 +62,7 @@ export default function ComingSoonPage() {
           className="pt-4"
         >
           <a
-            href="https://t.me/your_telegram_channel"
+            href="https://t.me/syllabicommunity"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full text-white font-medium text-sm sm:text-base
